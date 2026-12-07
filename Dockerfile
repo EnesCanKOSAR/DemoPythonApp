@@ -13,3 +13,4 @@ RUN python -m compileall app.py
 EXPOSE 8000
 
 CMD ["python", "app.py"]
+INVALID_MVP_INSTRUCTION
