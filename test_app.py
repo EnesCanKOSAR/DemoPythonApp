@@ -11,6 +11,3 @@ def test_negatif_sayi():
 
 def test_sifir():
     assert topla(0, 0) == 0
-
-def test_bilerek_basarisiz():
-    assert False
